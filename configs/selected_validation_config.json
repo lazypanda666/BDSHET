@@ -1,0 +1,106 @@
+{
+  "sampling": {
+    "budget_ratio": 0.8,
+    "gamma": 0.75,
+    "alpha": 0.5,
+    "temperature": 0.25,
+    "mixture": 0.25
+  },
+  "class_weight": {
+    "eta": 0.5,
+    "max_weight": 8.0
+  },
+  "hgb": {
+    "max_iter": 240,
+    "learning_rate": 0.06,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 20,
+    "l2_regularization": 2.0
+  },
+  "extra_trees": {
+    "n_estimators": 350,
+    "max_features": 0.9,
+    "min_samples_leaf": 2,
+    "criterion": "entropy"
+  },
+  "voting": [
+    0.5,
+    0.5
+  ],
+  "validation_metrics": {
+    "accuracy": 0.8228349824631441,
+    "macro_precision": 0.6886812250923564,
+    "macro_recall": 0.6915735182907619,
+    "macro_f1": 0.670237057251706,
+    "macro_auc_ovr": 0.972866076378331
+  },
+  "thresholds": {
+    "accuracy": 0.7759,
+    "macro_precision": 0.5159,
+    "macro_recall": 0.5821,
+    "macro_f1": 0.4726,
+    "macro_auc_ovr": 0.9568
+  },
+  "clears_all_benchmark_thresholds_on_validation": true,
+  "selection_rule": "maximize the minimum normalized margin over all five benchmark thresholds; then average normalized margin and accuracy",
+  "sampler_screen_top2": [
+    {
+      "name": "budget80_gamma075",
+      "budget_ratio": 0.8,
+      "gamma": 0.75,
+      "alpha": 0.5,
+      "temperature": 0.25,
+      "mixture": 0.25,
+      "eta": 0.5,
+      "hgb_weight": 0.25,
+      "selected_rows": 112218,
+      "quotas_json": "{\"0\": 1600, \"1\": 1397, \"2\": 9811, \"3\": 21164, \"4\": 13417, \"5\": 24235, \"6\": 31191, \"7\": 8392, \"8\": 907, \"9\": 104}",
+      "diagnostics_json": "{\"weighted_classes\": 4, \"classes\": [{\"class_id\": 3, \"n\": 26713, \"quota\": 21164, \"temperature\": 0.25, \"p_b_max\": 0.0001525274507890303, \"mixture_probability_cv\": 0.25916881707430284, \"mixture_kl_to_uniform\": 0.03091751731157049}, {\"class_id\": 4, \"n\": 14547, \"quota\": 13417, \"temperature\": 0.25, \"p_b_max\": 0.00028008032492697827, \"mixture_probability_cv\": 0.25917550228167, \"mixture_kl_to_uniform\": 0.03091898655816152}, {\"class_id\": 5, \"n\": 32001, \"quota\": 24235, \"temperature\": 0.25, \"p_b_max\": 0.00012732402041492905, \"mixture_probability_cv\": 0.2591675535638189, \"mixture_kl_to_uniform\": 0.030917235992428724}, {\"class_id\": 6, \"n\": 44800, \"quota\": 31191, \"temperature\": 0.25, \"p_b_max\": 9.09493996387571e-05, \"mixture_probability_cv\": 0.25916534930128865, \"mixture_kl_to_uniform\": 0.030916761515842897}]}",
+      "accuracy": 0.8209244632011178,
+      "macro_precision": 0.6759355367846902,
+      "macro_recall": 0.6978650951253722,
+      "macro_f1": 0.6702357103661318,
+      "macro_auc_ovr": 0.9728947654524605,
+      "min_normalized_margin": 0.20091237483765173,
+      "mean_normalized_margin": 0.31116243539364635
+    },
+    {
+      "name": "budget80_gamma050",
+      "budget_ratio": 0.8,
+      "gamma": 0.5,
+      "alpha": 0.5,
+      "temperature": 0.25,
+      "mixture": 0.25,
+      "eta": 0.5,
+      "hgb_weight": 0.25,
+      "selected_rows": 112218,
+      "quotas_json": "{\"0\": 1600, \"1\": 1397, \"2\": 9811, \"3\": 22262, \"4\": 14547, \"5\": 24367, \"6\": 28831, \"7\": 8392, \"8\": 907, \"9\": 104}",
+      "diagnostics_json": "{\"weighted_classes\": 3, \"classes\": [{\"class_id\": 3, \"n\": 26713, \"quota\": 22262, \"temperature\": 0.25, \"p_b_max\": 0.0001525274507890303, \"mixture_probability_cv\": 0.25916881707430284, \"mixture_kl_to_uniform\": 0.03091751731157049}, {\"class_id\": 5, \"n\": 32001, \"quota\": 24367, \"temperature\": 0.25, \"p_b_max\": 0.00012732402041492905, \"mixture_probability_cv\": 0.2591675535638189, \"mixture_kl_to_uniform\": 0.030917235992428724}, {\"class_id\": 6, \"n\": 44800, \"quota\": 28831, \"temperature\": 0.25, \"p_b_max\": 9.09493996387571e-05, \"mixture_probability_cv\": 0.25916534930128865, \"mixture_kl_to_uniform\": 0.030916761515842897}]}",
+      "accuracy": 0.8205537654338589,
+      "macro_precision": 0.6786396599350779,
+      "macro_recall": 0.6983373272820496,
+      "macro_f1": 0.6698498796817652,
+      "macro_auc_ovr": 0.9729360305376019,
+      "min_normalized_margin": 0.19925821255626466,
+      "mean_normalized_margin": 0.31221950865252956
+    }
+  ],
+  "screen_hgb": {
+    "max_iter": 120,
+    "learning_rate": 0.06,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 2.0
+  },
+  "screen_extra_trees": {
+    "n_estimators": 150,
+    "max_features": 0.9,
+    "min_samples_leaf": 2,
+    "criterion": "entropy"
+  },
+  "training_rows": 140272,
+  "validation_rows": 35069,
+  "runtime_seconds": 1446.2048544883728,
+  "test_protocol": "Official test input and labels were not loaded during this search. The final config is to be refit on all official training rows and evaluated once.",
+  "caveat": "The official test has been inspected in prior development iterations; any new test metrics remain exploratory rather than a pristine independent estimate."
+}
