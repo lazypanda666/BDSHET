@@ -34,12 +34,6 @@ BDSHET/
 │   ├── final_official_test_evaluation.json
 │   └── selected_validation_config.json
 │
-├── data/
-│   ├── README.md
-│   ├── raw/                 (.gitkeep)
-│   ├── processed/           (.gitkeep)
-│   └── model_inputs/        (.gitkeep)
-│
 ├── preprocessing/
 │   └── prepare_unsw_nb15.py
 ├── features/
@@ -51,10 +45,9 @@ BDSHET/
 │   └── model_components.py
 ├── evaluation/
 │   └── evaluate_final_official_test.py
-├── experiments/
-│   ├── optimize_sampling_and_trees.py
-│   └── focused_quota_weight_validation.py
-└── outputs/                 (.gitkeep)
+└── experiments/
+    ├── optimize_sampling_and_trees.py
+    └── focused_quota_weight_validation.py
 ```
 
 各目录用途：
@@ -63,10 +56,6 @@ BDSHET/
 | ------------------------------------------------ | ------------------------------------------------------------ |
 | `configs/final_official_test_evaluation.json`    | 最终评估使用的固定配置：数据路径、采样参数、树模型参数与投票权重 |
 | `configs/selected_validation_config.json`        | 参数搜索在验证集上选出的配置记录                             |
-| `data/README.md`                                 | 数据准备说明：所需文件、字段、标签与处理顺序                 |
-| `data/raw/`                                      | 放置两个官方原始 CSV（本仓库不包含数据）                     |
-| `data/processed/`                                | 清洗与划分后的中间 CSV 及审计信息                            |
-| `data/model_inputs/`                             | 冻结变换后的 NPZ 输入矩阵与元数据                            |
 | `preprocessing/prepare_unsw_nb15.py`             | 数据清洗、分组分层划分与划分清单生成                         |
 | `features/prepare_model_inputs.py`               | 类别编码、缩放、60 维输入构建与采样视图导出                  |
 | `sampling/sampler.py`                            | 类内偏离度、马氏距离与配额分配                               |
@@ -75,7 +64,6 @@ BDSHET/
 | `evaluation/evaluate_final_official_test.py`     | 最终训练与官方测试评估主入口                                 |
 | `experiments/optimize_sampling_and_trees.py`     | 采样与树模型参数搜索                                         |
 | `experiments/focused_quota_weight_validation.py` | 配额与类别权重的定向验证诊断                                 |
-| `outputs/`                                       | 所有脚本的运行输出目录，默认不纳入版本控制                   |
 
 ## 4. 运行环境与依赖
 
