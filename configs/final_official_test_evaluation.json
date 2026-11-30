@@ -1,0 +1,14 @@
+{
+  "input_test_npz": "data/model_inputs/official_test_model_inputs.npz",
+  "train_npz": "data/model_inputs/train_model_inputs.npz",
+  "validation_npz": "data/model_inputs/validation_model_inputs.npz",
+  "test_preprocessed_csv": "data/processed/test_preprocessed.csv",
+  "train_preprocessed_csv": "data/processed/train_preprocessed.csv",
+  "validation_preprocessed_csv": "data/processed/validation_preprocessed.csv",
+  "seed": 2026,
+  "sampling": {"budget_ratio": 0.8, "gamma": 0.75, "alpha": 0.5, "temperature": 0.25, "mixture": 0.25},
+  "class_weight": {"eta": 0.5, "max_weight": 8},
+  "hgb": {"max_iter": 240, "learning_rate": 0.06, "max_leaf_nodes": 63, "min_samples_leaf": 20, "l2_regularization": 2.0},
+  "extra_trees": {"n_estimators": 350, "max_features": 0.9, "min_samples_leaf": 2, "criterion": "entropy"},
+  "voting": [0.5, 0.5]
+}
